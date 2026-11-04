@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Ao publicar: Sitemap: https://<dominio>/sitemap.xml

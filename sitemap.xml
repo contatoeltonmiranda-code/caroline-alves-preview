@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Previa: dominio ainda nao definido. Ao publicar, trocar por URLs absolutas (https://<dominio>/...). Ver _brain/RESUMO.md -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>/</loc>
+    <lastmod>2026-11-04</lastmod>
+  </url>
+  <url>
+    <loc>/politica-de-privacidade.html</loc>
+    <lastmod>2026-11-04</lastmod>
+  </url>
+</urlset>
