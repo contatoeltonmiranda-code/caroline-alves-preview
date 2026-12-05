@@ -1,4 +1,4 @@
-/* Caroline Alves da Silva, LP (previa). Sem cookies, sem tracking, sem pedidos a terceiros. */
+/* Caroline Alves da Silva, LP (previa). Reveal ao scroll. Consentimento de cookies e GTM: ver consentimento.js e o <head>. */
 (function () {
   'use strict';
   window.__revealPronto = true;

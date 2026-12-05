@@ -1,0 +1,1173 @@
+{
+ "checks": {
+  "larguras": {
+   "1920x1080": {
+    "overflowX": 0,
+    "heroBtnBottom": 679,
+    "vh": 1080,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Atendimento online",
+     "Brasil e Portugal",
+     "Consulta jurídica"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": false,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 3078,
+      "p": 3156,
+      "circ": 2848,
+      "circW": 172,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 3078,
+      "p": 3156,
+      "circ": 2848,
+      "circW": 172,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 3078,
+      "p": 3156,
+      "circ": 2848,
+      "circW": 172,
+      "h3Linhas": 2
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa",
+     "CA"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 92,
+    "contactoFotosPB": 0
+   },
+   "1440x900": {
+    "overflowX": 0,
+    "heroBtnBottom": 679,
+    "vh": 900,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Atendimento online",
+     "Brasil e Portugal",
+     "Consulta jurídica"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": false,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 3071,
+      "p": 3149,
+      "circ": 2841,
+      "circW": 172,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 3071,
+      "p": 3149,
+      "circ": 2841,
+      "circW": 172,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 3071,
+      "p": 3149,
+      "circ": 2841,
+      "circW": 172,
+      "h3Linhas": 2
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa",
+     "CA"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 91,
+    "contactoFotosPB": 0
+   },
+   "1366x625": {
+    "overflowX": 0,
+    "heroBtnBottom": 540,
+    "vh": 625,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Atendimento online",
+     "Brasil e Portugal",
+     "Consulta jurídica"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": false,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 2868,
+      "p": 2946,
+      "circ": 2638,
+      "circW": 172,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 2868,
+      "p": 2946,
+      "circ": 2638,
+      "circW": 172,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 2868,
+      "p": 2946,
+      "circ": 2638,
+      "circW": 172,
+      "h3Linhas": 2
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa",
+     "CA"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 87,
+    "contactoFotosPB": 0
+   },
+   "1280x650": {
+    "overflowX": 0,
+    "heroBtnBottom": 537,
+    "vh": 650,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Atendimento online",
+     "Brasil e Portugal",
+     "Consulta jurídica"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": false,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 2824,
+      "p": 2900,
+      "circ": 2605,
+      "circW": 161,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 2824,
+      "p": 2900,
+      "circ": 2605,
+      "circW": 161,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 2824,
+      "p": 2900,
+      "circ": 2605,
+      "circW": 161,
+      "h3Linhas": 2
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa",
+     "CA"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 82,
+    "contactoFotosPB": 0
+   },
+   "1024x768": {
+    "overflowX": 0,
+    "heroBtnBottom": 657,
+    "vh": 768,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Brasil e Portugal"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": false,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 2926,
+      "p": 2998,
+      "circ": 2728,
+      "circW": 140,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 2926,
+      "p": 2998,
+      "circ": 2728,
+      "circW": 140,
+      "h3Linhas": 2
+     },
+     {
+      "h3": 2926,
+      "p": 2998,
+      "circ": 2728,
+      "circW": 140,
+      "h3Linhas": 2
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa",
+     "CA"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 66,
+    "contactoFotosPB": 0
+   },
+   "768x1024": {
+    "overflowX": 0,
+    "heroBtnBottom": 479,
+    "vh": 1024,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Brasil e Portugal"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": false,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 4115,
+      "p": 4157,
+      "circ": 3917,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4508,
+      "p": 4549,
+      "circ": 4310,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4874,
+      "p": 4916,
+      "circ": 4676,
+      "circW": 140,
+      "h3Linhas": 1
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 637,
+    "contactoFotosPB": 0
+   },
+   "390x664": {
+    "overflowX": 0,
+    "heroBtnBottom": 504,
+    "vh": 664,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Brasil e Portugal"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": true,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 3754,
+      "p": 3794,
+      "circ": 3556,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4145,
+      "p": 4185,
+      "circ": 3947,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4509,
+      "p": 4549,
+      "circ": 4311,
+      "circW": 140,
+      "h3Linhas": 1
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 494,
+    "contactoFotosPB": 0
+   },
+   "390x844": {
+    "overflowX": 0,
+    "heroBtnBottom": 504,
+    "vh": 844,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Brasil e Portugal"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": true,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 3754,
+      "p": 3794,
+      "circ": 3556,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4145,
+      "p": 4185,
+      "circ": 3947,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4509,
+      "p": 4549,
+      "circ": 4311,
+      "circW": 140,
+      "h3Linhas": 1
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 494,
+    "contactoFotosPB": 0
+   },
+   "360x640": {
+    "overflowX": 0,
+    "heroBtnBottom": 532,
+    "vh": 640,
+    "heroBtnVisivel": true,
+    "faixaRotulos": [
+     "Nacionalidade portuguesa",
+     "Brasil e Portugal"
+    ],
+    "faixaColisao": [],
+    "faixaCortado": true,
+    "faixasAnimadas": [],
+    "etapas": [
+     {
+      "h3": 3809,
+      "p": 3849,
+      "circ": 3611,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4200,
+      "p": 4240,
+      "circ": 4002,
+      "circW": 140,
+      "h3Linhas": 1
+     },
+     {
+      "h3": 4565,
+      "p": 4631,
+      "circ": 4367,
+      "circW": 140,
+      "h3Linhas": 2
+     }
+    ],
+    "abaRotulosVisiveis": [
+     "Nacionalidade portuguesa"
+    ],
+    "abaTextoCabe": true,
+    "quemUltimoParagrafoAteFimSeccao": 457,
+    "contactoFotosPB": 0
+   }
+  },
+  "r4": {
+   "1366x625": {
+    "heroBtnBottom": 646,
+    "vh": 625,
+    "passo": {
+     "pt": "162.94px",
+     "pb": "122.94px",
+     "h": 1049
+    },
+    "funciona": {
+     "pt": "172.14px",
+     "pb": "122.94px",
+     "h": 1074
+    },
+    "rodapeGrid": {
+     "pt": "132px",
+     "pb": "64px",
+     "h": 471
+    },
+    "circW": 224,
+    "etapas": [
+     {
+      "h3": 2665,
+      "p": 2714,
+      "circ": 2369
+     },
+     {
+      "h3": 2665,
+      "p": 2749,
+      "circ": 2353
+     },
+     {
+      "h3": 2665,
+      "p": 2749,
+      "circ": 2369
+     }
+    ],
+    "quemUltimoParagrafoAteFimSeccao": 123
+   },
+   "1440x900": {
+    "heroBtnBottom": 681,
+    "vh": 900,
+    "passo": {
+     "pt": "169.6px",
+     "pb": "129.6px",
+     "h": 1062
+    },
+    "funciona": {
+     "pt": "178.8px",
+     "pb": "129.6px",
+     "h": 1090
+    },
+    "rodapeGrid": {
+     "pt": "132px",
+     "pb": "64px",
+     "h": 471
+    },
+    "circW": 224,
+    "etapas": [
+     {
+      "h3": 2752,
+      "p": 2801,
+      "circ": 2456
+     },
+     {
+      "h3": 2752,
+      "p": 2837,
+      "circ": 2440
+     },
+     {
+      "h3": 2752,
+      "p": 2837,
+      "circ": 2456
+     }
+    ],
+    "quemUltimoParagrafoAteFimSeccao": 130
+   },
+   "390x664": {
+    "heroBtnBottom": 490,
+    "vh": 664,
+    "passo": {
+     "pt": "104px",
+     "pb": "80px",
+     "h": 1443
+    },
+    "funciona": {
+     "pt": "102.8px",
+     "pb": "80px",
+     "h": 1735
+    },
+    "rodapeGrid": {
+     "pt": "100px",
+     "pb": "48px",
+     "h": 947
+    },
+    "circW": 180,
+    "etapas": [
+     {
+      "h3": 3095,
+      "p": 3137,
+      "circ": 2843
+     },
+     {
+      "h3": 3558,
+      "p": 3600,
+      "circ": 3306
+     },
+     {
+      "h3": 3994,
+      "p": 4064,
+      "circ": 3742
+     }
+    ],
+    "quemUltimoParagrafoAteFimSeccao": 534
+   }
+  },
+  "r5medidas1440": {
+   "passo": {
+    "pt": "103.68px",
+    "pb": "103.68px",
+    "h": 970
+   },
+   "funciona": {
+    "pt": "142.512px",
+    "pb": "93.312px",
+    "h": 917
+   },
+   "rodapeGrid": {
+    "pt": "106px",
+    "pb": "60px",
+    "h": 463
+   }
+  },
+  "letraA": {
+   "pilhaVsCaslon": 0,
+   "pilhaVsAminusculo": 260,
+   "fontesCarregadas": [
+    "Caroline A maiusculo",
+    "Bevenida",
+    "Montserrat"
+   ],
+   "textos": [
+    "Caroline Alves da Silva",
+    "3. Acompanhamento processual",
+    "Caroline Alves da Silva",
+    "Caroline Alves da Silva",
+    "Caroline Alves da Silva"
+   ]
+  },
+  "links": {
+   "wa": [
+    "https://wa.me/351912998838",
+    "https://wa.me/351912998838",
+    "https://wa.me/351912998838",
+    "https://wa.me/351912998838",
+    "https://wa.me/351912998838"
+   ],
+   "waTodosCertos": true,
+   "nav": [
+    {
+     "txt": "Início",
+     "href": "#inicio",
+     "existe": true
+    },
+    {
+     "txt": "Áreas de atuação",
+     "href": "#nacionalidade-portuguesa",
+     "existe": true
+    },
+    {
+     "txt": "O primeiro passo",
+     "href": "#passo",
+     "existe": true
+    },
+    {
+     "txt": "Como funciona",
+     "href": "#funciona",
+     "existe": true
+    },
+    {
+     "txt": "Sobre a advogada",
+     "href": "#quem",
+     "existe": true
+    },
+    {
+     "txt": "Outros serviços jurídicos",
+     "href": "#outros-servicos",
+     "existe": true
+    },
+    {
+     "txt": "Contactos",
+     "href": "#contactos",
+     "existe": true
+    }
+   ],
+   "ancoras": [
+    {
+     "id": "nacionalidade-portuguesa",
+     "existe": true
+    },
+    {
+     "id": "filhos-de-portugueses",
+     "existe": true
+    },
+    {
+     "id": "netos-de-portugueses",
+     "existe": true
+    },
+    {
+     "id": "casamento-e-uniao-de-facto",
+     "existe": true
+    },
+    {
+     "id": "processos-em-curso",
+     "existe": true
+    },
+    {
+     "id": "outros-servicos",
+     "existe": true
+    },
+    {
+     "id": "transcricao-de-casamento",
+     "existe": true
+    },
+    {
+     "id": "revisao-de-sentencas-estrangeiras",
+     "existe": true
+    }
+   ],
+   "idsDuplicados": [],
+   "h1": 1,
+   "title": "Nacionalidade Portuguesa | Caroline Alves da Silva, Advogada",
+   "titleLen": 60,
+   "desc": "Advocacia em Portugal: nacionalidade portuguesa, transcrição de casamento e revisão e confirmação de sentenças estrangeiras. Atendimento individualizado.",
+   "descLen": 153,
+   "imgSemAlt": 0,
+   "gtmHead": true,
+   "gtmNoscript": true,
+   "primeiroNoHead": "<meta charset=\"utf-8\"> | <script async=\"\" src=\"https://www.googletagmanager.com/gtm.j"
+  },
+  "navClique": [
+   {
+    "href": "#nacionalidade-portuguesa",
+    "topo": 16
+   },
+   {
+    "href": "#outros-servicos",
+    "topo": 16
+   },
+   {
+    "href": "#passo",
+    "topo": 16
+   },
+   {
+    "href": "#contactos",
+    "topo": 16
+   },
+   {
+    "href": "#inicio",
+    "topo": 0
+   }
+  ],
+  "waPopup": "https://api.whatsapp.com/send/?phone=351912998838&text&type=phone_number&app_absent=0",
+  "politicaStatus": 200,
+  "cookies": {
+   "390": {
+    "visivel": true,
+    "cobreBotaoHero": false,
+    "consentDefault": "[[\"default\",\"denied\",\"denied\"]]",
+    "aposRecusar": {
+     "visivel": false,
+     "ls": "recusado"
+    },
+    "aposRecarregar": false,
+    "reabre": true,
+    "aposAceitar": {
+     "ls": "aceite",
+     "update": "[\"granted\"]"
+    },
+    "gtmPedido": true
+   },
+   "1440": {
+    "visivel": true,
+    "cobreBotaoHero": false,
+    "consentDefault": "[[\"default\",\"denied\",\"denied\"]]",
+    "aposRecusar": {
+     "visivel": false,
+     "ls": "recusado"
+    },
+    "aposRecarregar": false,
+    "reabre": true,
+    "aposAceitar": {
+     "ls": "aceite",
+     "update": "[\"granted\"]"
+    },
+    "gtmPedido": true
+   }
+  },
+  "politica": {
+   "overflowX": 0,
+   "gtm": true,
+   "navOutros": true,
+   "descLen": 153,
+   "overflowX390": 0
+  }
+ },
+ "shots": [
+  {
+   "item": 1,
+   "nome": "marca",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "01-marca-r4-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "quem-titulo",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "01-quem-titulo-r4-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "cartao-perfil",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "01-cartao-perfil-r4-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "rodape-nome",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "01-rodape-nome-r4-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "etapa3",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "01-etapa3-r4-1440.jpg"
+  },
+  {
+   "item": 2,
+   "nome": "dobra",
+   "ver": "r4",
+   "vw": 1366,
+   "arq": "02-dobra-r4-1366.jpg"
+  },
+  {
+   "item": 2,
+   "nome": "dobra",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "02-dobra-r4-1440.jpg"
+  },
+  {
+   "item": 2,
+   "nome": "dobra",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "02-dobra-r4-390.jpg"
+  },
+  {
+   "item": 3,
+   "nome": "faixa",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "03-faixa-r4-1440.jpg"
+  },
+  {
+   "item": 3,
+   "nome": "faixa",
+   "ver": "r4",
+   "vw": 1280,
+   "arq": "03-faixa-r4-1280.jpg"
+  },
+  {
+   "item": 3,
+   "nome": "faixa",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "03-faixa-r4-390.jpg"
+  },
+  {
+   "item": 4,
+   "nome": "hero-texto",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "04-hero-texto-r4-1440.jpg"
+  },
+  {
+   "item": 5,
+   "nome": "areas",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "05-areas-r4-1440.jpg"
+  },
+  {
+   "item": 5,
+   "nome": "areas",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "05-areas-r4-390.jpg"
+  },
+  {
+   "item": 6,
+   "nome": "passo",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "06-passo-r4-1440.jpg"
+  },
+  {
+   "item": 6,
+   "nome": "passo",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "06-passo-r4-390.jpg"
+  },
+  {
+   "item": 7,
+   "nome": "funciona",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "07-funciona-r4-1440.jpg"
+  },
+  {
+   "item": 7,
+   "nome": "funciona",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "07-funciona-r4-390.jpg"
+  },
+  {
+   "item": 8,
+   "nome": "etapas",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "08-etapas-r4-1440.jpg"
+  },
+  {
+   "item": 9,
+   "nome": "etapa3-texto",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "09-etapa3-texto-r4-1440.jpg"
+  },
+  {
+   "item": 10,
+   "nome": "quem",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "10-quem-r4-1440.jpg"
+  },
+  {
+   "item": 10,
+   "nome": "quem",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "10-quem-r4-390.jpg"
+  },
+  {
+   "item": 11,
+   "nome": "aba",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "11-aba-r4-1440.jpg"
+  },
+  {
+   "item": 11,
+   "nome": "aba",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "11-aba-r4-390.jpg"
+  },
+  {
+   "item": 12,
+   "nome": "outros",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "12-outros-r4-1440.jpg"
+  },
+  {
+   "item": 12,
+   "nome": "outros",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "12-outros-r4-390.jpg"
+  },
+  {
+   "item": 13,
+   "nome": "contactos",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "13-contactos-r4-1440.jpg"
+  },
+  {
+   "item": 13,
+   "nome": "contactos",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "13-contactos-r4-390.jpg"
+  },
+  {
+   "item": 14,
+   "nome": "rodape",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "14-rodape-r4-1440.jpg"
+  },
+  {
+   "item": 14,
+   "nome": "rodape",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "14-rodape-r4-390.jpg"
+  },
+  {
+   "item": 21,
+   "nome": "pagina-inteira",
+   "ver": "r4",
+   "vw": 1440,
+   "arq": "21-pagina-inteira-r4-1440.jpg"
+  },
+  {
+   "item": 21,
+   "nome": "pagina-inteira",
+   "ver": "r4",
+   "vw": 390,
+   "arq": "21-pagina-inteira-r4-390.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "marca",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "01-marca-r5-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "quem-titulo",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "01-quem-titulo-r5-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "cartao-perfil",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "01-cartao-perfil-r5-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "rodape-nome",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "01-rodape-nome-r5-1440.jpg"
+  },
+  {
+   "item": 1,
+   "nome": "etapa3",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "01-etapa3-r5-1440.jpg"
+  },
+  {
+   "item": 2,
+   "nome": "dobra",
+   "ver": "r5",
+   "vw": 1366,
+   "arq": "02-dobra-r5-1366.jpg"
+  },
+  {
+   "item": 2,
+   "nome": "dobra",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "02-dobra-r5-1440.jpg"
+  },
+  {
+   "item": 2,
+   "nome": "dobra",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "02-dobra-r5-390.jpg"
+  },
+  {
+   "item": 3,
+   "nome": "faixa",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "03-faixa-r5-1440.jpg"
+  },
+  {
+   "item": 3,
+   "nome": "faixa",
+   "ver": "r5",
+   "vw": 1280,
+   "arq": "03-faixa-r5-1280.jpg"
+  },
+  {
+   "item": 3,
+   "nome": "faixa",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "03-faixa-r5-390.jpg"
+  },
+  {
+   "item": 4,
+   "nome": "hero-texto",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "04-hero-texto-r5-1440.jpg"
+  },
+  {
+   "item": 5,
+   "nome": "areas",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "05-areas-r5-1440.jpg"
+  },
+  {
+   "item": 5,
+   "nome": "areas",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "05-areas-r5-390.jpg"
+  },
+  {
+   "item": 6,
+   "nome": "passo",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "06-passo-r5-1440.jpg"
+  },
+  {
+   "item": 6,
+   "nome": "passo",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "06-passo-r5-390.jpg"
+  },
+  {
+   "item": 7,
+   "nome": "funciona",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "07-funciona-r5-1440.jpg"
+  },
+  {
+   "item": 7,
+   "nome": "funciona",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "07-funciona-r5-390.jpg"
+  },
+  {
+   "item": 8,
+   "nome": "etapas",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "08-etapas-r5-1440.jpg"
+  },
+  {
+   "item": 9,
+   "nome": "etapa3-texto",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "09-etapa3-texto-r5-1440.jpg"
+  },
+  {
+   "item": 10,
+   "nome": "quem",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "10-quem-r5-1440.jpg"
+  },
+  {
+   "item": 10,
+   "nome": "quem",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "10-quem-r5-390.jpg"
+  },
+  {
+   "item": 11,
+   "nome": "aba",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "11-aba-r5-1440.jpg"
+  },
+  {
+   "item": 11,
+   "nome": "aba",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "11-aba-r5-390.jpg"
+  },
+  {
+   "item": 12,
+   "nome": "outros",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "12-outros-r5-1440.jpg"
+  },
+  {
+   "item": 12,
+   "nome": "outros",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "12-outros-r5-390.jpg"
+  },
+  {
+   "item": 13,
+   "nome": "contactos",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "13-contactos-r5-1440.jpg"
+  },
+  {
+   "item": 13,
+   "nome": "contactos",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "13-contactos-r5-390.jpg"
+  },
+  {
+   "item": 14,
+   "nome": "rodape",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "14-rodape-r5-1440.jpg"
+  },
+  {
+   "item": 14,
+   "nome": "rodape",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "14-rodape-r5-390.jpg"
+  },
+  {
+   "item": 21,
+   "nome": "pagina-inteira",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "21-pagina-inteira-r5-1440.jpg"
+  },
+  {
+   "item": 21,
+   "nome": "pagina-inteira",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "21-pagina-inteira-r5-390.jpg"
+  },
+  {
+   "item": 17,
+   "nome": "aviso-cookies",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "17-aviso-cookies-r5-1440.jpg"
+  },
+  {
+   "item": 17,
+   "nome": "aviso-cookies",
+   "ver": "r5",
+   "vw": 390,
+   "arq": "17-aviso-cookies-r5-390.jpg"
+  },
+  {
+   "item": 17,
+   "nome": "politica-cookies",
+   "ver": "r5",
+   "vw": 1440,
+   "arq": "17-politica-cookies-r5-1440.jpg"
+  }
+ ]
+}
