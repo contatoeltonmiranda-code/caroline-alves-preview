@@ -39,12 +39,12 @@
   --sec-y:clamp(80px,9vw,136px);
   --ease:cubic-bezier(.16,1,.3,1);
   --aba-h:82px;
-  --aba-txt-h:96px;
+  --aba-txt-h:118px;
 }
-@media (max-width:1024px){:root{--aba-h:70px;--aba-txt-h:84px}}
-@media (max-width:768px){:root{--aba-h:58px;--aba-txt-h:68px}}
-@media (max-width:600px){:root{--aba-h:44px;--aba-txt-h:56px}}
-@media (max-width:420px){:root{--aba-h:38px;--aba-txt-h:52px}}
+@media (max-width:1024px){:root{--aba-h:70px;--aba-txt-h:100px}}
+@media (max-width:768px){:root{--aba-h:58px;--aba-txt-h:80px}}
+@media (max-width:600px){:root{--aba-h:44px;--aba-txt-h:64px}}
+@media (max-width:420px){:root{--aba-h:38px;--aba-txt-h:58px}}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scrollbar-color:var(--areia) var(--marfim);background:var(--noite)}
@@ -208,13 +208,11 @@ p{text-wrap:pretty}
 /* aba com texto a correr la dentro (ref 7) */
 .aba--texto{--aba-h:var(--aba-txt-h);--aba-total:62%;filter:drop-shadow(0 4px 10px rgba(8,26,31,.18))}
 .aba__faixa{overflow:hidden;display:flex;align-items:center}
-/* r5 (item 11): texto parado (sem marquee) e mais discreto: letra menor, tom areia, aba mais baixa.
-   Uma so ocorrencia (+ monograma no desktop): nada fica cortado pelo chanfro. */
-.aba__trilho{display:flex;align-items:center;gap:.7em;width:max-content;padding-left:var(--gutter);padding-bottom:.06em;
-  font-family:var(--serif);font-size:calc(var(--aba-h) * .34);line-height:1;color:var(--tinta-clara);text-transform:lowercase;white-space:nowrap}
-.aba__trilho span{flex:none;opacity:.72}
-@media (max-width:899px){.aba__trilho .aba__x{display:none}}
-.aba__trilho b{flex:none;text-transform:none;font-weight:400;font-size:.8em;color:var(--cobre-claro);opacity:.8;letter-spacing:-.04em;
+/* r5b (Elton 05/12): visual do r4 (texto repetido, letra maior), mas parado (pedido da Caroline, item 11). */
+.aba__trilho{display:flex;align-items:center;gap:.55em;width:max-content;padding-bottom:.06em;
+  font-family:var(--serif);font-size:calc(var(--aba-h) * .44);line-height:1;color:var(--marfim);text-transform:lowercase;white-space:nowrap}
+.aba__trilho span{flex:none;opacity:.94}
+.aba__trilho b{flex:none;text-transform:none;font-weight:400;font-size:.8em;color:var(--cobre-claro);letter-spacing:-.04em;
   padding:.05em .28em;border:1px solid rgba(201,150,122,.5);border-radius:50%;line-height:1.3}
 
 /* ---------- PRIMEIRO PASSO (ref 9) ---------- */
@@ -572,7 +570,6 @@ p{text-wrap:pretty}
   .area h3,.area p{align-self:start}
 }
 /* aba com texto: em ecras muito estreitos (360px) a palavra cabe inteira antes do chanfro */
-@media (max-width:420px){.aba--texto{--aba-total:74%}}
 /* titulos dos cartoes sempre em 2 linhas no desktop/tablet (mesmo ritmo nos 4); no mobile seguem corridos */
 @media (max-width:560px){.area__br{display:none}}
 /* impeccable audit (icon-tile-stack): icone sem azulejo, traco fino cobre no canto do cartao ("icones discretos", pedido da cliente) */
